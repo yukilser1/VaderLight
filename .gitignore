@@ -1,0 +1,10 @@
+*.bin
+*.dll
+*.exe
+*.log
+*.ini
+*.lnk
+status.txt
+.vs/
+obj/
+bin/
